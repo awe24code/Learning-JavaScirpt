@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+    <script>
+        // alert('Hello, World!')    runs automatically when page is opened
+
+
+
+        // function hello(){
+        //     alert('Hello, world')  // in order to run this we have to call the function
+        // }
+
+
+        function hello(){
+
+            const heading = document.querySelector('h1');  // const is used because its value is never changed
+
+            if (heading.innerHTML === "Hello!"){
+                heading.innerHTML = "Goodbye!";
+            } else {
+                heading.innerHTML = "Hello!";
+            }
+
+        }
+
+
+    </script>
+</head>
+<body>
+    <h1>Hello!</h1>
+    <button onclick="hello()">Click Me</button>
+</body>
+</html>

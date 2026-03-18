@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+
+            // // change the color of title to red
+            // document.querySelector('#red').onclick = function(){
+            //     document.querySelector('#hello').style.color = 'red';
+            // }
+
+            // // change the color of title to green
+            // document.querySelector('#green').onclick = function(){
+            //     document.querySelector('#hello').style.color = 'green';
+            // }
+
+            // // change the color of title to blue
+            // document.querySelector('#blue').onclick = function(){
+            //     document.querySelector('#hello').style.color = 'blue';
+            // }
+
+
+            // while using button
+            document.querySelectorAll('button').forEach(function(button){
+                button.onclick = function(){
+                    document.querySelector('#hello').style.color = button.dataset.color;
+                }
+            })
+            
+
+            // while using select
+            document.querySelector('select').onchange = function() {
+                document.querySelector('#hello').style.color = this.value;
+            }
+
+        });
+    </script>
+</head>
+<body>
+    <h1 id = 'hello'>Hello!</h1>
+
+    <!--Using button-->
+    <button data-color="red">Red</button>
+    <button data-color="green">Green</button>
+    <button data-color="blue">Blue</button> 
+
+    
+    <!--Using select-->
+    <select name="color" id="color">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+    </select>
+
+
+</body>
+</html> 
